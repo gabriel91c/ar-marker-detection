@@ -1,25 +1,23 @@
 # AR Marker Detection
 
-[Exemple din prezentări](Exemple%20din%20prezentari/README.md)
+Am folosit OpenCV pentru a detecta marcaje ArUco și a proiecta o imagine peste ele, păstrând perspectiva camerei.
 
-Adaptare ArUco DICT_6X6_250. Prima comandă generează marker.png. Afișează markerul pe alt ecran sau imprimă-l. A doua comandă suprapune imaginea shapes.png din lecția Experts 12. Poți înlocui imaginea cu una proprie. Ieși cu Q din fereastra video.
+<p align="center">
+  <img src="assets/detectarea-markerului.png" alt="Detectarea markerului în perspectivă" width="565">
+</p>
 
-## Pornire cu Python 3.12
+## Configurare și utilizare
 
-Într-un mediu virtual pentru proiect, din acest director, rulează
+Generează `marker.png` cu prima comandă de mai jos. Imprimă marcajul sau afișează-l pe alt ecran. Pornește camera cu a doua comandă. Înlocuiește `shapes.png` pentru a schimba imaginea suprapusă. Q închide aplicația.
 
-~~~sh
+Într-un mediu virtual Python 3.12, din directorul proiectului, rulează
+
+```sh
 python -m pip install -r requirements.txt
 python main.py --generate
 python main.py
-~~~
-
-## Referințe didactice
-
-- Expert Lesson22RO.pptx • slide-uri 12, 14, 16, 23
-
-[Compară cu fragmentele din prezentare](Fragmente%20din%20lectie.md)
+```
 
 ## Verificare
 
-Generare, detecție și suprapunere pe marker sintetic verificate. Testele au fost făcute fără dispozitive fizice.
+Generare, detecție și suprapunere pe marker sintetic verificate.
